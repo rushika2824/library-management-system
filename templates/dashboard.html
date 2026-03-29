@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2 class="mb-4">Library Dashboard</h2>
+
+<div class="row">
+
+    <div class="col-md-3">
+        <div class="card bg-primary text-white p-3">
+            <h4>Total Books</h4>
+            <h2>{{ total_books }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-warning text-white p-3">
+            <h4>Issued Books</h4>
+            <h2>{{ issued_books }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-success text-white p-3">
+            <h4>Returned Books</h4>
+            <h2>{{ returned_books }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-dark text-white p-3">
+            <h4>Available Copies</h4>
+            <h2>{{ available_books }}</h2>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
